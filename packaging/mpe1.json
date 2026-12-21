@@ -1,0 +1,25 @@
+{
+  "name": "Asterisk Caller ID Lookup",
+  "id": "90329926-be63-447f-86b2-9c288f02c06b",
+  "version": [
+    0,
+    4,
+    0,
+    999
+  ],
+  "author": "Troky/GregorV; 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/AsteriskCallerID",
+  "forum_page": "https://forum.team-mediaportal.com/threads/new-plugin-asterisk-caller-id-notify-acid-notify.109939",
+  "description": "Asterisk Caller ID Lookup (ACID) for MediaPortal 1.39",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "dist/ACID.dll",
+      "dest": "%Plugins%\\process\\ACID.dll"
+    },
+    {
+      "local": "dist/Asterisk.NET.dll",
+      "dest": "%Plugins%\\process\\Asterisk.NET.dll"
+    }
+  ]
+}
