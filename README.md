@@ -1,5 +1,13 @@
 # Asterisk Caller ID Lookup (ACID) 0.4.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AsteriskCallerID/
+- Original author(s): Troky, GregorV
+- Licence: No standalone licence file was included in the original SVN project; all rights remain with the authors.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of the SourceForge `mp-plugins` `AsteriskCallerID` plugin to MediaPortal 1.39 / .NET 4.7.2.
 
 ## Status
